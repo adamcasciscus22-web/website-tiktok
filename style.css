@@ -1,0 +1,68 @@
+head {
+    cellpadding: 120px;
+}
+
+body {
+    background:linear-gradient(to bottom, #129beb, #074f92);
+}
+
+.div-body {
+    font-family: 'Arial', sans-serif;
+    color: white;
+    text-align: center;
+}
+
+.table-body {
+    margin: 0 auto;
+    border-collapse: collapse;
+    width: 65%;
+    height: 15%;
+    background-color: rgba(255, 195, 195, 0.2);
+}
+
+.table-bodyTR {
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    background-color: rgba(206, 252, 0, 0.2);
+    text-align: center;
+}
+
+.isi-body1 {
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, default;
+    text-align: center;
+    font-size: 50px;
+}
+
+.isi-body2 {
+    display: block;
+    margin: 10 auto;
+    width: 50vh;
+    height: 50vh;
+    block-size: auto;
+}
+
+.isi-body3 {
+    font-family: 'Arial', bold;
+    color: white;
+    text-align: center;
+    font-size: 40px;
+    border: 1px solid white;
+    padding: 10px;
+    border-radius: 10px;
+    text-decoration: none;
+}
+
+.isi-body4 {
+    font-family: 'Arial', bold;
+    color: white;
+    text-align: center;
+    border: 1px solid white;
+    padding: 10px;
+    hight: 50px;
+    width: 100px;
+
+.div-footer {
+    font-family: 'Arial', bold;
+    color: white;
+    text-align: center;
+    margin-bottom: 60px;
+}
